@@ -760,8 +760,8 @@ fun HomeScreen(
                                                 )
                                                 .then(
                                                     if (clearAllSelected) Modifier
-                                                        .border(3.dp, Color(0xFF3DA5FF).copy(alpha = 0.30f), RoundedCornerShape(12.dp))
-                                                        .border(1.5.dp, Color(0xFF3DA5FF), RoundedCornerShape(12.dp))
+                                                        .border(3.dp, Color(MaterialTheme.colorScheme.primary).copy(alpha = 0.30f), RoundedCornerShape(12.dp))
+                                                        .border(1.5.dp, Color(MaterialTheme.colorScheme.primary), RoundedCornerShape(12.dp))
                                                     else Modifier,
                                                 ),
                                             shape = RoundedCornerShape(12.dp),
