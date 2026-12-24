@@ -117,7 +117,7 @@ import androidx.core.content.edit
  * `field` (an app preference, a preset, a picker over several fields) is never tinted.
  */
 
-private val focusBlue = Color(0xFF3DA5FF)
+private val focusPurple = Color(0xFFB76AFF)
 
 val LocalSettingsScrollState = staticCompositionLocalOf<ScrollState?> { null }
 
@@ -742,8 +742,8 @@ internal fun Modifier.controllerFocusable(
                 // under controller nav, which is what sets `selected`; touch never does).
                 // Borders render identically on every driver.
                 Modifier
-                    .border(3.dp, focusBlue.copy(alpha = 0.30f), shape)
-                    .border(1.5.dp, focusBlue, shape)
+                    .border(3.dp, focusPurple.copy(alpha = 0.30f), shape)
+                    .border(1.5.dp, focusPurple, shape)
             } else {
                 Modifier
             }
