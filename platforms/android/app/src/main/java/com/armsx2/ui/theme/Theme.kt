@@ -57,14 +57,14 @@ object ThemeBridge {
 object ThemePreferences {
     private const val PreferenceKey = "ui.theme.mode"
 
-    val mode = mutableStateOf(ThemeMode.System)
+    val mode = mutableStateOf(ThemeMode.Purple)
 
     fun load() {
         // Name-matched rather than hand-enumerated, so adding a colour needs no change here.
         // Anything unrecognised — including the legacy "Dark" — resolves to Blue, which is
         // exactly what "Dark" used to render as.
         val stored = MainActivityRuntime.prefs.getString(PreferenceKey, ThemeMode.System.name)
-        mode.value = ThemeMode.entries.firstOrNull { it.name == stored } ?: ThemeMode.Blue
+        mode.value = ThemeMode.entries.firstOrNull { it.name == stored } ?: ThemeMode.Purple
         loadCustomColor()
         loadOledBase()
     }
@@ -356,15 +356,14 @@ private val DayScheme = lightColorScheme(
 // selection highlights instead of Night's blue-tinted ones (users asked for a black, not-blue UI).
 // Black = a slightly-lifted neutral dark; Oled = true #000000 for OLED panels (deepest black, less
 // power). Only surfaces/containers/outlines change; the primary accent stays for contrast/usability.
-private val BlackScheme = NightScheme.copy(
-    background = Color(0xFF0B0B0B),
-    surface = Color(0xFF111111),
-    surfaceVariant = Color(0xFF1B1B1B),
-    primaryContainer = Color(0xFF242424),
-    onPrimaryContainer = Color(0xFFEAEAEA),
-    secondaryContainer = Color(0xFF1A1A1A),
-    outline = Color(0xFF333333),
-    outlineVariant = Color(0xFF242424),
+private val PurpleScheme = tintedDark(
+accent = Color(0xFFB76AFF),
+accentContainer = Color(0xFF492078),
+onAccentContainer = Color(0xFFF2DEFF),
+background = Color(0xFF050308),
+surface = Color(0xFF0D0913),
+surfaceRaised = Color(0xFF191023),
+outline = Color(0xFF49305F),
 )
 
 private val OledScheme = NightScheme.copy(
