@@ -137,7 +137,7 @@ fun HotkeysTab(@Suppress("UNUSED_PARAMETER") state: MutableState<Settings>) {
                         unset -> str("hotkeys.notSet")
                         else -> binding
                     },
-                    color = if (capturing) Color(0xFFFFD33A) else Color(0xFFCCCCCC),
+                    color = if (capturing) Color(0xFFB76AFF) else Color(0xFFE8DDF2),
                     fontSize = 15.sp,
                     fontWeight = FontWeight.Bold,
                 )
