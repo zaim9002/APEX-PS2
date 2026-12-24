@@ -760,8 +760,8 @@ fun HomeScreen(
                                                 )
                                                 .then(
                                                     if (clearAllSelected) Modifier
-                                                        .border(3.dp, Color(MaterialTheme.colorScheme.primary).copy(alpha = 0.30f), RoundedCornerShape(12.dp))
-                                                        .border(1.5.dp, Color(MaterialTheme.colorScheme.primary), RoundedCornerShape(12.dp))
+                                                        .border(3.dp, MaterialTheme.colorScheme.primary.copy(alpha = 0.30f), RoundedCornerShape(12.dp))
+                                                        .border(1.5.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(12.dp))
                                                     else Modifier,
                                                 ),
                                             shape = RoundedCornerShape(12.dp),
@@ -2087,7 +2087,7 @@ private fun RecentGameCard(game: GameInfo, selected: Boolean = false, onClick: (
         GameCover(
             game,
             Modifier.fillMaxWidth().aspectRatio(coverAspectRatio())
-                .coverFrame(selected, 2.5.dp, Color(0xFF3DA5FF), memcard = showsMemcardCover(game)),
+                .coverFrame(selected, 2.5.dp, MaterialTheme.colorScheme.primary, memcard = showsMemcardCover(game)),
         )
         Spacer(Modifier.height(5.dp))
         Text(game.displayTitle(EnglishTitles.enabled.value), style = MaterialTheme.typography.labelMedium, maxLines = 1, overflow = TextOverflow.Ellipsis)
@@ -2695,7 +2695,7 @@ private fun ShelfGameCard(game: GameInfo, width: Dp, reflectionHeight: Dp, selec
             Modifier.fillMaxWidth().aspectRatio(0.7f)
                 .then(
                     if (selected)
-                        Modifier.border(2.5.dp, Color(0xFF3DA5FF), RoundedCornerShape(4.dp))
+                        Modifier.border(2.5.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(4.dp))
                     else Modifier,
                 ),
             cornerRadius = 0.dp,
