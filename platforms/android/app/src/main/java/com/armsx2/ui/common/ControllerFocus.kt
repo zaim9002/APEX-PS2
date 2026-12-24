@@ -30,7 +30,7 @@ import androidx.compose.runtime.LaunchedEffect
  * a sensible control instead of being spent waking the focus system.
  */
 
-private val FocusRingColor = Color(0xFF3DA5FF)
+private val FocusRingColor = Color(0xFFB76AFF)
 
 /**
  * Visible focus ring drawn when this element (or a focusable child of it) holds
