@@ -268,7 +268,7 @@ fun SettingsScreen(
                             Box(Modifier.controllerFocusable("settings.action.play", CircleShape, onConfirm = { playScoped(g) })) {
                                 RoundAction(
                                     "▶", str("action.play"), { playScoped(g) },
-                                    glyphColor = androidx.compose.ui.graphics.Color(0xFF3DDC84),
+                                    glyphColor = MaterialTheme.colorScheme.primary,
                                 )
                             }
                         }
